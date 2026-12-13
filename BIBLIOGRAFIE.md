@@ -54,7 +54,4 @@ a limbajului Python și a bibliotecilor utilizate
 
 
 
-Data accesarii: 13.12.2026
-
-
 
