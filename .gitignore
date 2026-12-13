@@ -1,0 +1,20 @@
+
+# Fisiere temporare Python
+__pycache__/
+*.py[cod]
+
+# Cache Pytest
+.pytest_cache/
+
+# Medii virtuale
+.venv/
+venv/
+env/
+
+# Configurari editor
+.vscode/
+.idea/
+
+# Sistem de operare
+.DS_Store
+Thumbs.db
